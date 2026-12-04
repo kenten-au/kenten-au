@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header&text=Kenten%20Au&fontSize=40" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&lines=ML+%2F+AI+%C2%B7+Mobile+%26+Web+%C2%B7+UX;From+Figma+to+code" />
 
