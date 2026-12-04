@@ -9,8 +9,8 @@
 <picture><img src="https://skillicons.dev/icons?i=python,ts,react,nodejs,pytorch,firebase,azure,linux,figma&theme=dark" /></picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kenten-au/kenten-au/output/github-snake-dark.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/kenten-au/kenten-au/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kenten-au/kenten-au/output/github-snake-dark.svg?v=2" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/kenten-au/kenten-au/output/github-snake.svg?v=2" />
 </picture>
 
 ### Find me
