@@ -1,6 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8DAA1,100:CD5123&height=120&section=header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8ED9B,100:EB482F&height=120&section=header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Figtree&size=24&pause=1000&color=CD5123&lines=ML+%2F+AI+%C2%B7+Mobile+%26+Web+%C2%B7+UX;From+Figma+to+code" />
+<img src="https://readme-typing-svg.demolab.com?font=Figtree&size=24&pause=1000&color=EB482F&lines=ML+%2F+AI+%C2%B7+Mobile+%26+Web+%C2%B7+UX;From+Figma+to+code" />
 
 ### Tech
 <img src="https://skillicons.dev/icons?i=python,ts,react,nodejs,pytorch,firebase,azure,linux,figma&theme=dark" />
