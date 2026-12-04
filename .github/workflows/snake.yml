@@ -24,7 +24,7 @@ jobs:
 
       - name: Remove the progress bar under the snake
         run: |
-          python3 - dist/github-snake.svg dist/github-snake-dark.svg <<'PY'
+          sudo python3 - dist/github-snake.svg dist/github-snake-dark.svg <<'PY'
           import re, sys
           for path in sys.argv[1:]:
               s = open(path).read()
