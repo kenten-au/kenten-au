@@ -17,7 +17,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="tech-dark.svg" />
-  <img src="tech.svg" alt="ML & AI: Python, PyTorch, scikit-learn, pandas, Hugging Face, YOLO, Jupyter, LangChain, ComfyUI, n8n. Mobile & Web: TypeScript, JavaScript, HTML, CSS, React Native, Expo. Cloud & Tools: Azure, Firebase, Linux, Git. Design: Figma, Photoshop, Illustrator, Framer, Blender." />
+  <img src="tech.svg" alt="ML & AI: Python, PyTorch, scikit-learn, pandas, Hugging Face, YOLO, Jupyter, LangChain, ComfyUI, n8n. Mobile & Web: TypeScript, JavaScript, HTML/CSS, React Native, Expo. Design: Figma, Photoshop, Illustrator, Framer, Blender. Cloud & Tools: Azure, Firebase, Linux, Git." />
 </picture>
 </p>
 
