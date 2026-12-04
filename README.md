@@ -1,19 +1,37 @@
 <picture><img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8ED9B,100:EB482F&height=120&section=header&animation=fadeIn" /></picture>
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="typing-dark.svg" />
   <img src="typing.svg" alt="ML / AI · Mobile & Web · UX" />
 </picture>
+</p>
 
-### Tech
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="heading-tech-dark.svg" />
+  <img src="heading-tech.svg" alt="Tech" />
+</picture>
+</p>
+
+<p>
 <picture><img src="https://skillicons.dev/icons?i=python,ts,react,nodejs,pytorch,firebase,azure,linux,figma&theme=dark" /></picture>
+</p>
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kenten-au/kenten-au/output/github-snake-dark.svg?v=2" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/kenten-au/kenten-au/output/github-snake.svg?v=2" />
 </picture>
+</p>
 
-### Find me
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="heading-findme-dark.svg" />
+  <img src="heading-findme.svg" alt="Find me" />
+</picture>
+</p>
+
 <a href="https://kenten.tech"><img src="portfolio.svg" alt="Portfolio" /></a>&nbsp;
 <a href="https://linkedin.com/in/kenten-au"><img src="linkedin.svg" alt="LinkedIn" /></a>
 
