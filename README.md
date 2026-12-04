@@ -1,6 +1,9 @@
 <picture><img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8ED9B,100:EB482F&height=120&section=header&animation=fadeIn" /></picture>
 
-<picture><img src="https://readme-typing-svg.demolab.com?font=Figtree&size=24&pause=1000&color=EB482F&lines=ML+%2F+AI+%C2%B7+Mobile+%26+Web+%C2%B7+UX;From+Figma+to+code" /></picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="typing-dark.svg" />
+  <img src="typing.svg" alt="ML / AI · Mobile & Web · UX" />
+</picture>
 
 ### Tech
 <picture><img src="https://skillicons.dev/icons?i=python,ts,react,nodejs,pytorch,firebase,azure,linux,figma&theme=dark" /></picture>
