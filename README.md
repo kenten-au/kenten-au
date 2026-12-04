@@ -15,7 +15,10 @@
 </p>
 
 <p>
-<picture><img src="https://skillicons.dev/icons?i=python,ts,react,nodejs,pytorch,firebase,azure,linux,figma&theme=dark" /></picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="tech-dark.svg" />
+  <img src="tech.svg" alt="ML & AI: Python, PyTorch, scikit-learn, pandas, Hugging Face, YOLO, Jupyter. Mobile & Web: TypeScript, React Native, Expo, Firebase. Cloud & Tools: Azure, Linux, Git, pytest. Design: Figma, Photoshop, Illustrator, Framer, Blender." />
+</picture>
 </p>
 
 <p>
