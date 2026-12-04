@@ -1,6 +1,6 @@
 <picture><img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8ED9B,100:EB482F&height=120&section=header&animation=fadeIn" /></picture>
 
-<p>
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="typing-dark.svg" />
   <img src="typing.svg" alt="ML / AI · Mobile & Web · UX" />
